@@ -1,0 +1,63 @@
+ANA CLARA E YASMIN DIAS.
+
+PERGUNTAS;
+
+ 1- A criatividade humana não surge “do nada”. Ela é baseada em tudo que já vimos, lemos, ouvimos e vivemos ao longo da vida. Nosso cérebro usa essas experiências, memórias e emoções como base e combina tudo isso de maneiras diferentes para criar algo novo. Por isso, mesmo quando parece totalmente original, sempre existe alguma influência do que já conhecemos.
+
+ 2- Para criar uma frase poética sobre o pôr do sol, o processo mental começa com a lembrança de experiências já vividas, como imagens do céu com cores alaranjadas, vermelhas e douradas. Em seguida, pensamos nas emoções que esse momento transmite, como calma, paz ou saudade. Depois, usamos nosso conhecimento da linguagem, escolhendo palavras que soem bonitas e combinem entre si. Também utilizamos referências de textos, poemas, músicas ou frases que já conhecemos. Assim, juntamos memórias, emoções e conhecimento da língua para formar uma frase original.
+
+3- Sim, um computador poderia aprender a “criar”. Se ele tivesse acesso a uma quantidade muito grande de informações, como livros, textos e imagens, ele conseguiria identificar padrões, como a forma que as palavras são usadas ou como as imagens são construídas. Isso funcionaria assim: o computador analisa todos esses dados e aprende como eles são organizados. Depois, quando recebe um comando (por exemplo, criar uma frase ou imagem), ele usa esse aprendizado para combinar informações e gerar algo novo. Mesmo não tendo sentimentos ou consciência, ele consegue produzir conteúdos criativos ao misturar tudo o que aprendeu, de forma parecida com o que os seres humanos fazem, mas baseado em dados e padrões.
+
+SITUAÇÃO;
+
+1. Benefícios e oportunidades da IA Generativa na arte/design
+
+A IA generativa traz várias vantagens para artistas e designers. Ela pode ajudar a criar ideias mais rapidamente, gerar imagens, músicas e textos em poucos segundos e servir como ferramenta de inspiração. Além disso, facilita o trabalho, economiza tempo em tarefas repetitivas e permite que mais pessoas, mesmo sem muita experiência, consigam criar conteúdos visuais e artísticos.
+
+2. Riscos, desafios e dilemas éticos
+
+Apesar dos benefícios, existem vários desafios. Um dos principais é a questão da autoria, já que muitas vezes a IA usa obras de outros artistas para aprender, sem autorização. Isso pode gerar plágio ou uso indevido de estilos. Outro risco é a desvalorização do trabalho humano, já que algumas pessoas podem preferir usar IA no lugar de contratar artistas. Além disso, existem problemas como a criação de conteúdos falsos, manipulação de imagens e uso irresponsável da tecnologia.
+
+3. O que podemos fazer como sociedade?
+
+Para aproveitar os benefícios e reduzir os impactos negativos, é importante:
+
+Escolas: ensinar sobre uso consciente da IA, ética e criatividade
+Empresas: usar a IA de forma responsável, respeitando direitos autorais
+Governo: criar leis que protejam artistas e regulem o uso da tecnologia
+
+Também é importante garantir transparência (deixar claro quando algo foi feito por IA), valorizar o trabalho humano e usar a IA como ferramenta de apoio, não como substituição total.
+
+REGISTRO;
+
+1. Diagnóstico médico
+
+Risco principal:
+Diagnóstico errado, podendo prejudicar a saúde do paciente.
+
+Como pode acontecer: IA pode errar na leitura do exame ou não ter dados suficientes.
+
+Mitigação:
+O médico sempre deve conferir o resultado da IA.
+
+2. Projeto de engenharia
+
+Risco principal:
+A peça quebrar e causar acidente.
+
+Como pode acontecer:
+A IA pode focar só em deixar mais leve e esquecer da resistência.
+
+Mitigação:
+Fazer testes e ter engenheiros revisando o projeto.
+
+3. Segurança bancária
+
+Risco principal:
+Alguém invadir a conta e fazer fraude.
+
+Como pode acontecer:
+A IA pode ser enganada por imitação de voz.
+
+Mitigação:
+Usar mais de uma forma de segurança (senha, código, etc).

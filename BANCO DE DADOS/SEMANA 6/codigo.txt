@@ -1,0 +1,42 @@
+-- cria a tabela de salas
+CREATE TABLE Salas (
+    SalaID INT PRIMARY KEY, -- id da sala
+    NomeSala VARCHAR(50) -- nome da sala
+);
+
+-- cria a tabela de reservas
+CREATE TABLE Reservas (
+    ReservaID INT AUTO_INCREMENT PRIMARY KEY, -- id automático da reserva
+    SalaID INT, -- sala que foi reservada
+    DataReserva DATETIME, -- data e hora da reserva
+    Usuario VARCHAR(100), -- quem reservou
+    FOREIGN KEY (SalaID) REFERENCES Salas(SalaID) -- liga com a tabela salas
+);
+
+-- adiciona uma sala
+INSERT INTO Salas (SalaID, NomeSala) 
+VALUES (1, 'Sala A');
+
+-- define o nível mais seguro
+SET SESSION TRANSACTION ISOLATION LEVEL SERIALIZABLE;
+
+-- começa a transação
+BEGIN;
+
+-- só insere se não tiver outra reserva igual
+INSERT INTO Reservas (SalaID, DataReserva, Usuario)
+SELECT 1, '2024-08-21 10:00:00', 'Pedro'
+WHERE NOT EXISTS (
+    -- verifica se já existe essa reserva
+    SELECT 1 FROM Reservas
+    WHERE SalaID = 1 
+    AND DataReserva = '2024-08-21 10:00:00'
+);
+
+-- salva no banco
+COMMIT;
+
+ROLLBACK;
+
+-- mostra os dados 
+SELECT * FROM Reservas, salas;

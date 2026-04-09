@@ -1,0 +1,49 @@
+Prezada liderança técnica,
+
+Gostaria de compartilhar a proposta de abordagem para a implementação da navegação entre a tela principal de listagem de produtos e a tela de detalhes no aplicativo de catálogo, destacando as boas práticas adotadas para garantir a manutenção e qualidade do projeto a longo prazo.
+
+1. Lógica de navegação e passagem de parâmetros
+Na tela principal, ao selecionar um produto, o sistema deve capturar o identificador único (ID) desse item. Esse ID será então passado como parâmetro para a próxima tela por meio do mecanismo de navegação adotado (por exemplo, rotas nomeadas, parâmetros de URL ou argumentos de navegação, dependendo da tecnologia utilizada).
+Essa abordagem garante desacoplamento entre as telas, evitando o envio de objetos completos e reduzindo o consumo de memória.
+
+2. Configuração da tela de detalhes
+A tela de detalhes será responsável por receber o ID do produto e, a partir dele, executar a busca das informações completas em uma fonte de dados (API, banco local ou repositório).
+Recomendamos o uso de uma camada de abstração (como um repositório ou serviço) para realizar essa consulta, promovendo separação de responsabilidades e facilitando testes.
+
+3. Carregamento e exibição dos dados
+Ao iniciar, a tela de detalhes deve:
+
+Validar o ID recebido
+
+Exibir um estado de carregamento (loading)
+
+Buscar os dados do produto
+
+Tratar possíveis erros (ex: produto não encontrado)
+
+Renderizar as informações completas após o sucesso
+
+Esse fluxo melhora a experiência do usuário e torna o sistema mais resiliente.
+
+4. Boas práticas adotadas
+
+Uso de arquitetura em camadas (ex: MVVM, MVC ou Clean Architecture)
+
+Separação entre lógica de negócio e interface
+
+Reutilização de componentes
+
+Tratamento de erros e estados da aplicação
+
+Código desacoplado e testável
+
+Essa estrutura facilita futuras manutenções, escalabilidade do sistema e integração com novas funcionalidades.
+
+5. Entrega no AVA
+O entregável consiste neste e-mail descritivo, que será submetido conforme orientações da atividade, documentando a abordagem técnica e as decisões adotadas pelo grupo.
+
+Permanecemos à disposição para eventuais ajustes ou alinhamentos.
+
+Atenciosamente,
+
+Yasmin Silva Dias

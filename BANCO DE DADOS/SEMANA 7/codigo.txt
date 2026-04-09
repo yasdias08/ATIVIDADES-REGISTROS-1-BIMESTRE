@@ -1,0 +1,68 @@
+-- create
+CREATE TABLE Clientes (
+    ClienteID INT PRIMARY KEY AUTO_INCREMENT,
+    Nome VARCHAR(100),
+    Email VARCHAR(100),
+    Cpf VARCHAR(50),
+    Endereco VARCHAR(100)
+);
+
+
+CREATE TABLE Produtos (
+    ProdutoID INT PRIMARY KEY AUTO_INCREMENT,
+    Nome_Produto VARCHAR(100),
+    Tipo_Produto VARCHAR(100),
+    Categoria_Produto VARCHAR(100)
+);
+
+CREATE TABLE Pedido (
+    PedidoID INT PRIMARY KEY AUTO_INCREMENT,
+    ClienteID INT,
+    ProdutoID INT,
+    Itens_Pedido INT,
+    Numero_Pedido INT,
+    
+    FOREIGN KEY (ClienteID) REFERENCES Clientes(ClienteID),
+    FOREIGN KEY (ProdutoID) REFERENCES Produtos(ProdutoID)
+)
+
+-- fetch 
+SELECT * FROM Clientes;
+SELECT * FROM Produtos;
+SELECT * FROM Pedido;
+
+INSERT INTO Clientes (Nome, Email, Cpf, Endereco)
+VALUES 
+('Yasmin', 'yas@gmail.com', '000.000.000-00', 'km18'),
+('Ana', 'Ana@gmail.com', '000.000.000-00', 'JD. Flores'),
+('Evilyn', 'Evilyn@gmailcom', '000.000.000-00', 'Padroeira'),
+('Ryan', 'Ryan@gmail.com', '000.000.000-00', 'Veloso');
+
+INSERT INTO Produtos (Nome_Produto, Tipo_Produto, Categoria_Produto)
+VALUES
+('Pc', 'Gamer', 'Tecnológico'),
+('Notebook', 'Portatil', 'Tecnológico'),
+('Escova de Cabelo', 'Polvo', 'Auto Cuidado'),
+('Mochila', 'Preta', 'Escolar');
+
+INSERT INTO Pedido (ClienteID, ProdutoID, Itens_Pedido, Numero_Pedido)
+VALUES
+(1, 1, 2, 1),
+(2, 2, 3, 2),
+(3, 3, 4, 3),
+(4, 4, 5, 4);
+
+SELECT * FROM Clientes;
+SELECT * FROM Produtos;
+SELECT * FROM Pedido;
+
+UPDATE Clientes
+SET Email = 'yas123@gmail.com'
+WHERE ClienteID = 1;
+
+DELETE FROM Pedido
+WHERE PedidoID = 4;
+
+SELECT * FROM Clientes;
+SELECT * FROM Produtos;
+SELECT * FROM Pedido;
